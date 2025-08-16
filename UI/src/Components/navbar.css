@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 16px 32px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  
+}
+
+
+.navbarLogo img {
+  height: 65px;
+  width: auto;
+  border: 2px solid #e3e8ee;
+  border-radius: 50%;
+}
+
+.navbarLinks {
+  display: flex;
+  gap: 24px;
+  
+}
+
+.navbarLinks a {
+  text-decoration: none;
+  color: #2d5a5a;
+  font-weight: 400;
+  font-size: 20px;
+  padding: 8px 14px; 
+  border-radius: 6px; 
+  transition: all 0.4s ease;
+  position: relative; 
+}
+
+.navbarLinks a:hover {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(45, 90, 90, 0.15) 0%, transparent 100%),
+    radial-gradient(circle at 80% 80%, rgba(230, 168, 85, 0.15) 0%, transparent 100%);
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  color: #1a2f2f; 
+}
+
+
+.navbarButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.navbarButtons button {
+  padding: 10px 28px;
+  border: 2px solid #2d5a5a;
+  font-size: 18px;
+  background-color: transparent;
+  color: #2d5a5a;
+  font-weight: 500;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbarButtons button:hover {
+  background-color: #2d5a5a;;
+  color: white;
+}
+.navbarButtons .signin
+{
+  background-color: #2d5a5a;
+  color: white;
+  &:hover{
+    color: #2d5a5a;
+     background-color: white;
+  }
+}
+
+

@@ -1,0 +1,70 @@
+.cardcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; 
+    margin:  100px;
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+}
+
+.cardcontainer .card
+{
+    height: 300px;
+    width: 340px;
+    gap: 10px;  
+    margin: 10px;
+    padding: 25px;
+    border: 4px solid white;
+    border-radius: 15px 20px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Courier New', monospace !important;
+
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 20px rgba(0,0,0,0.2);
+    transition: 0.3s ease-in-out;
+}
+
+.card .cardName
+{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 9px;
+    color: #203a43;
+
+}
+.icon
+{
+    border: 2px solid rgb(194, 194, 99);
+    border-radius: 50%;
+    font-size: 5rem;
+    padding: 15px;
+    background: linear-gradient(12deg, rgba(49, 67, 73, 0.85), rgba(167, 96, 30, 0.85));
+    color: #fff;
+}  
+
+.content
+{
+    
+    margin-top: 10px;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    color: #7a7878;
+    font-weight: 400;
+    
+}
+h1{
+    text-align: center;
+    margin: 50px;
+    font-size: 2.5rem;
+    color: #203a43;
+    
+}
+

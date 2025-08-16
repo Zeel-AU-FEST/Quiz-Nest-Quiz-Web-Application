@@ -1,0 +1,89 @@
+/* Container holding both image and content */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+/* Image container styling */
+.imagecontainer {
+  position: relative;
+  width: 500px;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Shared image styling */
+.imagecontainer img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fade 8s infinite;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Flip 2nd and 4th images horizontally to face right */
+.imagecontainer img:nth-child(2),
+.imagecontainer img:nth-child(4) {
+  transform: scaleX(-1);
+}
+
+/* Set animation delay to show one image at a time */
+.imagecontainer img:nth-child(1) {
+  animation-delay: 0s;
+}
+.imagecontainer img:nth-child(2) {
+  animation-delay: 2s;
+}
+.imagecontainer img:nth-child(3) {
+  animation-delay: 4s;
+}
+.imagecontainer img:nth-child(4) {
+  animation-delay: 6s;
+}
+
+/* Fade in one-by-one animation */
+@keyframes fade {
+  0% {
+    opacity: 1;
+  }
+  24% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.contentcontainer {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.contentcontainer h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #203a43;
+}
+
+.contentcontainer p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #7a7878;
+  font-weight: 500;
+}

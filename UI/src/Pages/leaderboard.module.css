@@ -1,0 +1,66 @@
+.leaderboardWrapper {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.leaderboardCard {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+}
+
+.entry {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 30px;
+  border-bottom: 1px solid #eee;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.entry:last-child {
+  border-bottom: none;
+}
+
+.rank {
+  font-weight: bold;
+  color: #203a43;
+}
+
+.name {
+  color: #333;
+}
+
+.score {
+  color: #2c5364;
+}
+
+/* Top 3 highlight colors */
+.gold {
+  background: #ffeaa7;
+}
+
+.silver {
+  background: #dfe6e9;
+}
+
+.bronze {
+  background: #fab1a0;
+}

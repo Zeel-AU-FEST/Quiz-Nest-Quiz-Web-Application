@@ -1,0 +1,38 @@
+.missioncontainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+
+.missionimagecontainer {
+  position: relative;
+  width: 500px;
+  height: 8vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.missionimagecontainer img{
+  height: 450px;
+}
+.missioncontentcontainer
+{
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;  
+  color: #203a43;
+}
+.missioncontentcontainer p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #7a7878;
+  font-weight: 500;
+}

@@ -1,0 +1,105 @@
+/* Title Section */
+.title {
+  text-align: center;
+  margin: 40px 0 20px;
+  color: #2c3e50;
+}
+
+.title h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.title p {
+  font-size: 1.4rem;
+  color: #555;
+}
+
+/* Select Dropdown Wrapper */
+.selectBoxWrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto 40px;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Card Grid */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  padding: 0 40px 60px;
+  background-color: white;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #f0f0f3, #ffffff);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+  height: 400px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Section */
+.cardImageWrapper {
+  height: 50%;
+  width: 100%;
+  background-color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Content Section */
+.cardContentWrapper {
+  height: 50%;
+  padding: 20px;
+  text-align: center;
+}
+
+.cardContentWrapper h3 {
+  font-size: 1.5rem;
+  color: #203a43;
+  margin-bottom: 10px;
+}
+
+.cardContentWrapper p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+.cardBtn {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #203a43, #2c5364);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cardBtn:hover {
+  background: linear-gradient(135deg, #d67215, #ffb347);
+}
